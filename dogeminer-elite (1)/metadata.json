@@ -1,0 +1,5 @@
+{
+  "name": "DogeMiner Elite",
+  "description": "A Telegram-style crypto cloud mining simulation app. Features daily mining, VIP upgrades, team referrals, and wallet management with a sleek dark-mode UI.",
+  "requestFramePermissions": []
+}
